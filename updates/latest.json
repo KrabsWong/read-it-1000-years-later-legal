@@ -1,7 +1,7 @@
 {
-  "body": "This release lets you export rendered reading panels that now include the article title, making it easier to reference the original source in your saved images and PDFs.\n\n## Highlights\n\n- Export rendered reading panels with the article title included.\n- Improved the accuracy of summary image generation.\n- Refined background tests to keep side panel behavior stable.\n- Streamlined the underlying export logic for clearer, more reliable results.",
-  "name": "Version 1.2.5",
-  "publishedAt": "2026-09-08T23:48:33.919Z",
-  "url": "https://github.com/KrabsWong/read-it-1000-years-later-legal/blob/main/CHANGELOG.md#version-125",
-  "version": "1.2.5"
+  "body": "This release improves Tencent Token Plan setup, makes long deep-read generations reliable, and hardens GitHub sync with queued runs and isolated per-tab UI state.\n\n## Highlights\n\n- Updated Tencent Token Plan configuration options and labels in Settings.\n- Long deep-read generations now complete reliably instead of failing or cutting off.\n- GitHub sync runs are queued and serialized, with improved remote discovery of repositories and files.\n- Each tab keeps its own side panel state, so changing views in one tab no longer affects another.",
+  "name": "Version 1.3.0",
+  "publishedAt": "2026-11-23T10:16:12.120Z",
+  "url": "https://github.com/KrabsWong/read-it-1000-years-later-legal/blob/main/CHANGELOG.md#version-130",
+  "version": "1.3.0"
 }

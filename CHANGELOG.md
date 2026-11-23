@@ -2,6 +2,19 @@
 
 Public release notes for the Chrome extension.
 
+<!-- read-it-1000-years-later:v1.3.0:start -->
+## Version 1.3.0
+
+This release improves Tencent Token Plan setup, makes long deep-read generations reliable, and hardens GitHub sync with queued runs and isolated per-tab UI state.
+
+## Highlights
+
+- Updated Tencent Token Plan configuration options and labels in Settings.
+- Long deep-read generations now complete reliably instead of failing or cutting off.
+- GitHub sync runs are queued and serialized, with improved remote discovery of repositories and files.
+- Each tab keeps its own side panel state, so changing views in one tab no longer affects another.
+<!-- read-it-1000-years-later:v1.3.0:end -->
+
 <!-- read-it-1000-years-later:v1.2.5:start -->
 ## Version 1.2.5
 
