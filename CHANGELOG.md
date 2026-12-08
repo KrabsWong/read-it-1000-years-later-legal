@@ -2,6 +2,19 @@
 
 Public release notes for the Chrome extension.
 
+<!-- read-it-1000-years-later:v1.4.0:start -->
+## Version 1.4.0
+
+This release refreshes the look of the extension with two new appearance themes and improves how provider models are discovered, so model pickers now reflect up-to-date capabilities and limits. It also includes a large internal cleanup that makes syncing, summaries, and research more reliable.
+
+## Highlights
+
+- Provider model catalogs are now loaded from models.dev, including capability metadata, context limits, and fast cached startup.
+- New Monochrome and Warm appearance themes, plus a unified accent palette and clearer success states across the UI.
+- More dependable background work for GitHub sync, summaries, web search, and research, with better handling of stalled or failed requests.
+- Clearer diagnostics when a model returns an empty response, along with smaller rendering and settings fixes.
+<!-- read-it-1000-years-later:v1.4.0:end -->
+
 <!-- read-it-1000-years-later:v1.3.0:start -->
 ## Version 1.3.0
 

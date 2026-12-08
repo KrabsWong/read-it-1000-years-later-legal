@@ -1,7 +1,7 @@
 {
-  "body": "This release improves Tencent Token Plan setup, makes long deep-read generations reliable, and hardens GitHub sync with queued runs and isolated per-tab UI state.\n\n## Highlights\n\n- Updated Tencent Token Plan configuration options and labels in Settings.\n- Long deep-read generations now complete reliably instead of failing or cutting off.\n- GitHub sync runs are queued and serialized, with improved remote discovery of repositories and files.\n- Each tab keeps its own side panel state, so changing views in one tab no longer affects another.",
-  "name": "Version 1.3.0",
-  "publishedAt": "2026-11-23T10:16:12.120Z",
-  "url": "https://github.com/KrabsWong/read-it-1000-years-later-legal/blob/main/CHANGELOG.md#version-130",
-  "version": "1.3.0"
+  "body": "This release refreshes the look of the extension with two new appearance themes and improves how provider models are discovered, so model pickers now reflect up-to-date capabilities and limits. It also includes a large internal cleanup that makes syncing, summaries, and research more reliable.\n\n## Highlights\n\n- Provider model catalogs are now loaded from models.dev, including capability metadata, context limits, and fast cached startup.\n- New Monochrome and Warm appearance themes, plus a unified accent palette and clearer success states across the UI.\n- More dependable background work for GitHub sync, summaries, web search, and research, with better handling of stalled or failed requests.\n- Clearer diagnostics when a model returns an empty response, along with smaller rendering and settings fixes.",
+  "name": "Version 1.4.0",
+  "publishedAt": "2026-12-08T03:38:33.215Z",
+  "url": "https://github.com/KrabsWong/read-it-1000-years-later-legal/blob/main/CHANGELOG.md#version-140",
+  "version": "1.4.0"
 }
